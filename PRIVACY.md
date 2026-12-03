@@ -6,24 +6,24 @@ What StarBot, the Discord bot Star runs for Star's Rebellion, sees, what it keep
 
 ## What StarBot sees
 
-- Messages in the channels it can see. It only acts on a few: messages in the text chat of the voice call it's in (to read them out and show them on the stream overlay), messages that @ it, and mods' role mentions in event forum posts. Message text is never saved.
+- Messages in the channels it can see. It only acts on a few: messages in the text chat of the voice call it's in (to read them out and show them on the stream overlay), messages in a channel where someone has StarBot's Activity open (to show and babble them there), messages that @ it, and mods' role mentions in event forum posts. Message text is never saved.
 - Who's in which voice call. While a stream overlay is open, it also notices when people in its call start and stop talking, so their avatar can bounce. It never listens to, decodes or records anyone's voice.
-- Your server nickname, role colour and when you're typing, to show you on the stream overlay. These aren't saved either.
+- Your server nickname, role colour and when you're typing, to show you on the stream overlay and in StarBot's Activity. These aren't saved either. When you open the Activity, you sign in with Discord so StarBot knows who you are (your user ID); that sign-in is only held in memory, and is gone within a day.
 
 ## What StarBot keeps
 
 Stored on StarBot's server, against your Discord user ID:
 
-- The voice and pitch it reads you out with (a random one is picked for you the first time), whether you've unlocked the secret voices, and any secret voice you've picked (cleared when StarBot leaves the call).
+- The voice and pitch it reads you out with (a random one is picked for you the first time), whether you've unlocked the secret voices, and any secret voice you've picked (cleared when StarBot leaves the call, or every day at 4am UTC).
 - Your stream overlay avatar: a random blobcat, or an image you uploaded. Uploads are posted in the server's review channel for mods to approve or reject.
-- Overlay settings you or a mod picked: your display name, avatar size, whether it bounces, and whether you're hidden.
+- Overlay settings you or a mod picked: your display name, avatar size, whether it bounces, and whether you're hidden. Also whether a mod has muted you in StarBot's Activity, and until when.
 - For anyone given a stream overlay link: whose it is, a scrambled (hashed) copy of it rather than the link itself, and their overlay layout settings.
-- Server settings and event data: the event forum and its tags, voice roles, the ping channel, and which forum post belongs to which event.
+- Server settings and event data: the event forum and its tags, voice roles, the ping channel, which forum post belongs to which event, and the Activity background a mod set for the server. A background you send with /starbot background is only held in memory: until a mod reviews it (a day at most), then until that Activity closes.
 - Error logs, which can include Discord user, channel and server IDs, kept by the hosting service for a limited time.
 
 ## Who it's shared with
 
-Nobody. Nothing is sold or used for advertising. StarBot runs on Railway (its hosting service) and works through Discord. While the stream overlay is on, whatever it shows is on the stream.
+Nobody. Nothing is sold or used for advertising. StarBot runs on Railway (its hosting service) and works through Discord. While the stream overlay is on, whatever it shows is on the stream, and everyone with StarBot's Activity open sees what it shows.
 
 ## Removing your data
 
