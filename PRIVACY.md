@@ -18,7 +18,7 @@ Stored on StarBot's server, against your Discord user ID:
 - Your stream overlay avatar: a random blobcat, or an image you uploaded. Uploads are posted in the server's review channel for mods to approve or reject.
 - Overlay settings you or a mod picked: your display name, avatar size, whether it bounces, and whether you're hidden. Also whether a mod has muted you in StarBot's Activity, and until when.
 - For anyone given a stream overlay link: whose it is, a scrambled (hashed) copy of it rather than the link itself, and their overlay layout settings.
-- Server settings and event data: the event forum and its tags, voice roles, the ping channel, which forum post belongs to which event, and the Activity background a mod set for the server. A background you send with /starbot background is only held in memory: until a mod reviews it (a day at most), then until that Activity closes.
+- Server settings and event data: the event forum and its tags, voice roles, the ping channel, which forum post belongs to which event, and the Activity background a mod set for the server. A background you send with /starbot background is only held in memory: until a mod reviews it (a day at most), then until that channel's Activity has been closed for 15 minutes.
 - Error logs, which can include Discord user, channel and server IDs, kept by the hosting service for a limited time.
 
 ## Who it's shared with
